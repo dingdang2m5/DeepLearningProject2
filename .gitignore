@@ -1,0 +1,20 @@
+# Kaggle competition data: do not redistribute in a public repo.
+# Download with: kaggle competitions download -c nyu-dl-f26-project-2 && unzip into nyu-dl-f26-project-2/
+nyu-dl-f26-project-2/
+*.zip
+
+# per-question outputs contain validation/test questions; keep only summaries
+eval_out/**/*.jsonl
+*.raw.jsonl
+
+# training outputs (large); the final adapter is committed separately as final_adapter/
+runs/
+wandb/
+figs/
+
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/

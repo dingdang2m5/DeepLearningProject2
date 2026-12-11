@@ -1,0 +1,56 @@
+{
+  "bare": {
+    "diff/easy": 0.97,
+    "diff/hard": 0.02,
+    "diff/medium": 0.4,
+    "overall": 0.4633,
+    "pattern/(a-b)*c": 0.04,
+    "pattern/a*b": 0.8,
+    "pattern/a*b-c": 0.0,
+    "pattern/a+b": 0.98,
+    "pattern/a+b*c": 0.0,
+    "pattern/a-b": 0.96,
+    "frac_no_final": 0.0167,
+    "frac_truncated": 0.0,
+    "mean_tokens": 6.8,
+    "seconds": 9.0
+  },
+  "plain": {
+    "diff/easy": 0.2,
+    "diff/hard": 0.07,
+    "diff/medium": 0.04,
+    "overall": 0.1033,
+    "pattern/(a-b)*c": 0.04,
+    "pattern/a*b": 0.04,
+    "pattern/a*b-c": 0.1,
+    "pattern/a+b": 0.34,
+    "pattern/a+b*c": 0.04,
+    "pattern/a-b": 0.06,
+    "frac_no_final": 0.63,
+    "frac_truncated": 0.0967,
+    "mean_tokens": 26.6,
+    "seconds": 47.1
+  },
+  "fewshot": {
+    "diff/easy": 1.0,
+    "diff/hard": 0.75,
+    "diff/medium": 0.98,
+    "overall": 0.91,
+    "pattern/(a-b)*c": 0.84,
+    "pattern/a*b": 0.98,
+    "pattern/a*b-c": 0.66,
+    "pattern/a+b": 1.0,
+    "pattern/a+b*c": 0.98,
+    "pattern/a-b": 1.0,
+    "frac_no_final": 0.0,
+    "frac_truncated": 0.0,
+    "mean_tokens": 28.7,
+    "seconds": 62.5
+  },
+  "_meta": {
+    "adapter": null,
+    "gpu": "Apple MPS",
+    "split": "validation",
+    "n": 300
+  }
+}
